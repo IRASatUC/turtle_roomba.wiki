@@ -1,1 +1,0 @@
-[software guide](https://github.com/IRASatUC/turtle_roomba/master/docs/software_setup_jetson-nano.md)
